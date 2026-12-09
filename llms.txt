@@ -1,0 +1,14 @@
+# Bostrak Bilservice AS
+
+- Bransje: Reparasjon og vedlikehold av motorvogner
+- Sted: Drangedal
+- E-post: info@altenaoccasions.nl
+
+## Tjenester
+
+- Service og vedlikehold: Jevnlig service og vedlikehold hjelper bilen å holde seg i god stand over tid.
+- Bilreparasjon: Lager bilen nye lyder, lyser en varsellampe eller oppfører den seg annerledes? Vi ser på feilen og reparerer.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
